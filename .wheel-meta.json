@@ -1,0 +1,22 @@
+{
+  "wheel_id": 988,
+  "structure": "umbrella",
+  "slug": "thechildcarenearme-150",
+  "project": "childcare-centres-australia-c744e11e9fbc4f829262db15610a07c0a42",
+  "parent_t1_ref": "thechildcarenearme-014",
+  "node_role": "buffer",
+  "money_target": "thechildcarenearme.com.au",
+  "primary_kw": "childcare centres australia",
+  "intended_url": "https://sitesau.github.io/thechildcarenearme-150/",
+  "tier": "T2",
+  "writeback_nonce": "2214ba19f05da3ad",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/childcare-centres-australia-014/",
+      "anchor": "more on childcare centres australia",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
